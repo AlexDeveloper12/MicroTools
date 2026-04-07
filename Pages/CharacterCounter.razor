@@ -1,0 +1,38 @@
+@page "/character-counter"
+
+<h3>Character Counter</h3>
+
+<textarea 
+    @bind="text" 
+    @bind:event="oninput"
+    class="form-control" 
+    rows="8">
+</textarea>
+
+<div class="mt-3">
+
+    <p>Characters: @CharacterCount</p>
+    <p>Words: @WordCount</p>
+    <p>Lines: @LineCount</p>
+
+</div>
+
+@code {
+    private string text = "";
+
+    private const int MaxLength = 280;
+
+    private int CharacterCount => text?.Length ?? 0;
+
+    private int Remaining => MaxLength - CharacterCount;
+
+    private int WordCount =>
+        string.IsNullOrWhiteSpace(text)
+            ? 0
+            : text.Split(' ', StringSplitOptions.RemoveEmptyEntries).Length;
+
+    private int LineCount =>
+        string.IsNullOrEmpty(text)
+            ? 0
+            : text.Split('\n').Length;
+}

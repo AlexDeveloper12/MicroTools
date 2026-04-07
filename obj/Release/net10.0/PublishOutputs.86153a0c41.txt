@@ -1,0 +1,4 @@
+/Users/alexbiddle/Desktop/MicroTools/MicroTools/bin/Release/net10.0/publish/wwwroot/index.html
+/Users/alexbiddle/Desktop/MicroTools/MicroTools/bin/Release/net10.0/publish/MicroTools.runtimeconfig.json
+/Users/alexbiddle/Desktop/MicroTools/MicroTools/bin/Release/net10.0/publish/dotnet.js
+/Users/alexbiddle/Desktop/MicroTools/MicroTools/bin/Release/net10.0/publish/web.config
